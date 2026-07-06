@@ -1,0 +1,1 @@
+function filter(){let q=search.value.toLowerCase();document.querySelectorAll('#menu tbody tr').forEach(r=>r.style.display=r.innerText.toLowerCase().includes(q)?'':'none')}
